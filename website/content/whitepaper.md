@@ -141,7 +141,7 @@ A multisig wallet owns the project vault and approves solver rewards within the 
 | Independent audit | Not done |
 | Customer checking service | Not built |
 
-The first test contracts, launched in December 2026, could never pay solvers and let a miner prepare puzzles in advance. The current ones replace them. Test ALIF mined on the old contracts does not carry over. The [contracts and their tests](https://alif.avyron.cloud/mine/alif-contracts.zip) and the [miner](https://alif.avyron.cloud/mine/alif-miner.zip) are free to download and read.
+The first test contracts, launched in December 2026, could never pay solvers and let a miner prepare puzzles in advance. The current ones replace them. Test ALIF mined on the old contracts does not carry over. The [contracts and their tests](https://alif.avyron.cloud/mine/alif-contracts.zip) and the [miner](https://alif.avyron.cloud/mine/alif-miner.zip) are free to download and read, and the whole project is on [GitHub](https://github.com/bluephonix786-ship-it/alif). The published source of all five contracts matches the code on the chain exactly.
 
 ## Published wallets and contracts
 
@@ -164,7 +164,7 @@ Each step starts only when the one before it is finished. No dates are set.
 
 1. **Legal review:** written advice on what may be issued, sold and advertised, and where.
 2. **Customer test:** 10 conversations with possible customers, and at least one paid trial.
-3. **Open code:** source code verified on BscScan. The code and a miner guide are already public.
+3. **Open code (done December 24, 2026):** public source code, a miner guide, a Docker image and verified contracts.
 4. **Solution review:** university experts appointed and the review process tested.
 5. **Public testnet:** outside miners running for several weeks without a major fault.
 6. **Independent audit:** every serious finding fixed and the report published.

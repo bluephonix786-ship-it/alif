@@ -1,7 +1,7 @@
 "use client";
 import { usePathname } from "next/navigation";
 import { Image, StyleSheet, Text, View } from "react-native";
-import { C, EMAIL, SANS } from "@/lib/site";
+import { C, EMAIL, SANS, GITHUB } from "@/lib/site";
 import { A, P, Wrap } from "./ui";
 const links = [["/science/", "Science"], ["/creator/", "Creator"], ["/mine/", "Mine"], ["/network/", "Network"], ["/whitepaper/", "Whitepaper"], ["/pilot/", "Pilot"], ["/explorer", "Explorer"]] as const;
 const s = StyleSheet.create({
@@ -18,5 +18,5 @@ export function Header() {
 }
 export const Footer = () => <View role="contentinfo" style={{ borderTopWidth: 1, borderColor: C.line, paddingVertical: 34 }}><Wrap>
   <P style={{ fontSize: 15, lineHeight: 24 }}>ALIF runs on a test network. Test ALIF has no monetary value and is not for sale. The contracts have not been independently audited.</P>
-  <P style={{ fontSize: 15, marginTop: 10 }}>Contact: <A href={`mailto:${EMAIL}`}>{EMAIL}</A></P>
+  <P style={{ fontSize: 15, marginTop: 10 }}>Contact: <A href={`mailto:${EMAIL}`}>{EMAIL}</A>. Code: <A href={GITHUB}>GitHub</A></P>
 </Wrap></View>;
