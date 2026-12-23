@@ -1,0 +1,18 @@
+# ALIF_PAY_TO=0xYourAddress docker compose up -d
+services:
+  miner:
+    image: ghcr.io/bluephonix786-ship-it/alif-miner:latest
+    build: ./miner
+    environment:
+      ALIF_PAY_TO: ${ALIF_PAY_TO:?Set ALIF_PAY_TO to the address that should receive the ALIF}
+      ALIF_WORKERS: ${ALIF_WORKERS:-}
+    volumes:
+      - alif-wallet:/data
+    restart: unless-stopped
+    read_only: true
+    tmpfs: /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  alif-wallet:
+    name: alif-wallet

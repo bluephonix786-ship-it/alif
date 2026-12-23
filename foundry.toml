@@ -1,0 +1,24 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.30"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 1000
+via_ir = false
+fs_permissions = [{ access = "read", path = "./test/vectors.json" }]
+remappings = ["@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/", "forge-std/=lib/forge-std/src/"]
+
+[fuzz]
+runs = 2000
+
+[invariant]
+runs = 200
+depth = 100
+fail_on_revert = true
+
+[lint]
+lint_on_build = false
