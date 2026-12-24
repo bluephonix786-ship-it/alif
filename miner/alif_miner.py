@@ -124,7 +124,7 @@ def main():
     size = [chain.read(k)[0] for k in ("worlds()", "props()", "clauses()", "parities()")]
     say(f"Fees paid by {account.address}. Rewards go to {pay_to}. Using {o.workers} processor threads.")
     while int(chain.ask("eth_getBalance", account.address, "latest"), 16) == 0:
-        say("This wallet needs a little free test BNB: https://www.bnbchain.org/en/testnet-faucet")
+        say("This wallet needs a little free test BNB: https://faucet.quicknode.com/bnb/testnet")
         say(f"Paste this address there: {account.address}   Checking again in 30 seconds.")
         time.sleep(30)
 

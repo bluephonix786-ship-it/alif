@@ -21,7 +21,7 @@ Without Docker, on Linux or macOS with Python 3.9 or newer:
 git clone https://github.com/bluephonix786-ship-it/alif && bash alif/miner/start.sh --pay-to YOUR_ADDRESS
 ```
 The miner makes a small wallet for network fees and prints its address. Send it a little free test BNB from the
-[official faucet](https://www.bnbchain.org/en/testnet-faucet). The key to your rewards never needs to be on the mining
+[QuickNode faucet](https://faucet.quicknode.com/bnb/testnet). The key to your rewards never needs to be on the mining
 computer. Add `--workers 4` to use four processor threads. Mining uses a lot of electricity.
 
 ## Contracts
